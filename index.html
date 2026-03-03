@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pottery Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/26e39d1938.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<!-- HEADER -->
+<header class="header">
+  <div class="logo"><i class="fa-solid fa-mug-saucer"></i> Pottery Dashboard</div>
+  <div class="icons">
+    <i class="fa-solid fa-bell"></i><span class="notify">3</span>
+    <i class="fa-solid fa-user"></i>
+    <i class="fa-solid fa-envelope"></i>
+  </div>
+</header>
+
+
+<main class="container">
+
+  <!-- TOP STATS -->
+  <section class="stats">
+    <div class="stat-card"><h4>Total Sales</h4><h2>$8,420</h2></div>
+    <div class="stat-card"><i class="fa-brands fa-first-order"></i> <br>
+        <h4>Orders</h4></i><h2>235</h2></div>
+    <div class="stat-card"><h4>Products</h4><h2>58 Items</h2></div>
+    <div class="stat-card"><h4>Workshops</h4><h2>12 Classes</h2></div>
+  </section>
+
+  <!-- MAIN GRID -->
+  <section class="grid">
+
+    <!-- LEFT COLUMN -->
+    <div class="left-column">
+
+      <!-- SALES OVERVIEW -->
+
+      <div class="card">
+        <h3>Sales Overview</h3>
+        <p class="muted">Monthly Revenue</p>
+        
+<!-- GRAPH CANVAS (ADD HERE) -->
+  <canvas id="salesChart" width="600" height="300"></canvas>
+
+  <!-- DOWNLOAD BUTTON (OPTIONAL) -->
+  <button onclick="downloadImage()">Download Graph Image</button>
+        <div class="categories">
+          <div>Mugs<br><strong>$2,340</strong></div>
+          <div>Vases<br><strong>$3,120</strong></div>
+          <div>Bowls<br><strong>$1,540</strong></div>
+          <div>Plates<br><strong>$1,420</strong></div>
+        </div>
+      </div>
+
+      <!-- RECENT ORDERS -->
+      <div class="card">
+        <h3>Recent Orders</h3>
+
+        <div class="order">
+            <img src="images/download.jpg">
+          <span>Order #1024 – Sarah M.</span>
+          <span class="tag shipped">Shipped</span>
+          <small>Today</small>
+        </div>
+
+        <div class="order">
+            
+              <img src="images/male.jpg">
+          <span>Order #1023 – Jason K.</span>
+          <span class="tag progress">In Progress</span>
+          <small>April 18</small>
+        </div>
+
+        <div class="order">
+            <img src="images/images.jpg">
+          <span>Order #1021 – Emma R.</span>
+          <span class="tag done">Completed</span>
+          <small>April 16</small>
+          
+        </div>
+      </div>
+      
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right-column">
+
+      <!-- WORKSHOPS -->
+      <div class="card">
+        <h3>Workshop Schedule</h3>
+
+        <div class="workshop">
+          <span>Beginner’s Wheel Throwing</span>
+          <button class="danger">Fully Booked</button>
+        </div>
+
+        <div class="workshop">
+          <span>Hand-Building Techniques</span>
+          <button class="success">4 Spots Left</button>
+        </div>
+      </div>
+
+      <!-- POPULAR PRODUCTS -->
+      <div class="card">
+        <h3>Popular Products</h3>
+        <div class="products">
+          <img src="images/Rmalepott.jpg">
+          <img src="images/Rpotto.jpg">
+          <img src="images/Rfemapott.jpg">
+          <img src="images/Rpotto1.jpg">
+        </div>
+      </div>
+
+      <!-- IN THE STUDIO -->
+      <div class="card">
+        <h3>In the Studio Now</h3>
+        <div class="studio">
+          <div>
+            <img src="images/calebottom.jpg">
+            <p><strong>Anna</strong><br>Wheel Throwing</p>
+          </div>
+          <div>
+            <img src="images/calebottom1.jpg">
+            <p><strong>Michael</strong><br>Glazing</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<script src="server.js"></script>
+</body>
+</html>
